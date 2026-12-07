@@ -1,0 +1,23 @@
+# Environment variables & API keys
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# CrewAI local cache / memory
+.crewai/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# VS Code & OS files
+.vscode/
+.DS_Store
+Thumbs.db
